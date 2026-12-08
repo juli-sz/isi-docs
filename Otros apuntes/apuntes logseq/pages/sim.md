@@ -1,0 +1,12 @@
+-
+- ## Primer trabajo práctico
+	- Prueba chi-cuadrada
+		- Oi: cantidad de datos que tenes en determinado intervao
+		- Ei: n/m
+			- n: cantidad de datos
+			- m: la raiz cuadrada de n
+			-
+- UN eventp genera un cambio de estado en el sistema
+-
+-
+-

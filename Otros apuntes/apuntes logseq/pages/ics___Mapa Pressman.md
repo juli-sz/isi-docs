@@ -1,0 +1,364 @@
+---
+
+mindmap-plugin: basic
+
+---
+
+- # Ingeniería de Software
+- ## Software
+- Dominios
+	- Software de Sisteamas
+	- Software de aplicación
+	- Software de ingeniería y ciencias
+	- Software de línea de productos
+	- Aplicaciones web
+	- Software de inteligencia artificial
+- [Definición]
+- SW heredado
+- ## [Definición]
+- Herramientas
+	- CASE
+		- Es el nombre dado al sw usado como apoyo para el proceso de desarrollo
+		- Automatizan algunas actividades del proceso y proveen información acerca del software que se está desarrollando
+		- Herramientas
+		- Workbenches
+		- Entornos
+- Métodos
+- Proceso
+	- Activiades estructurales
+		- Comunicación
+		- Planeación
+		- Modelado
+		- Construcción
+		- Despliegue
+		- Se aplican en forma iterativa a medida avanza el proyecto
+			- Se ejecutan a través de cierto número de repeticiones
+		- Formada por un conjunto de acciones
+			- Cada acción se encuentra definida por un conjunto de tareas
+				- Identifica tareas de  trabajo, productos, puntos de aseguramiento de la calidad y puntos de referencia para evaluar el avance
+	- Actividades sombrilla
+		- Seguimiento y control del proyecto de software
+		- Administración del riesgo
+		- Aseguramiento de la calidad del software
+		- Revisiones técnicas
+		- Medición
+		- Administración de la configuración del software
+		- Administración de la reutilzación
+		- Preparación y producción del producto dde trabajo
+	- Cada proceso adoptado para cierto proyecto es distinto de otro adoptado para otro proyecto. Cada proceso es único
+	- Modelos de procesos
+		- Enfatizan la definición, la identificación y la aplicación detallada de las actividades y tareas del proceso
+		- Modelo ágil
+		- Modelo general de proceso (capítulo 2)
+		- Flujo de proceso
+			- Manera en que están organizadas las actividades estructurales y las acciones y tareas que ocurren dentro de cada una con respecto de la secuencia y el tiempo
+			- Flujo de proceso lineal
+			- Flujo de proceso evolutivo
+		- Identificación de tareas
+		- Patrones del proceso
+			- Formato
+				- Nombre del patrón
+				- Fuerzas
+					- Ambiente en el que se encuentra
+					- Aspectos que hacen visible el problema y afectan su solución
+						- Básicamente su entorno
+				- Tipo (sugeridos por AMBLER)
+					- Patrón de tarea
+						- Problema asociado a una acción tarea de trabajo
+						- Nivel de abstracción bajo
+					- Patrón de etapa
+						- Problema asociado a una actividad estructural
+						- Incorpora múltiples patrones de tarea
+						- Nivel de abstracción medio
+					- Patrón de fase
+						- Define la secuencia de las actividades estructurales
+						- Nivel de abstracción alto
+				- Contexto inicial
+					- Condiciones en las que se aplica el patrón
+				- Problema
+				- Solución
+					- Cómo implementar con éxito el patrón
+				- Contexto resultante
+					- Condiciones que resultarán una vez que se haya implementado con éxito el patrón
+				- Patrones relacionados
+					- Puede representarse como una jerarquía
+			- Pueden reutilizarse para la definición de variantes del proceso
+				- Se pueden emplear como bloques constituyentes del modelo del proceso
+		- Enfoques para la evaluación y mejora de un proceso de software
+			- Método de evaluación del estándar CMMI para el proceso de mejora (SCAMPI)
+				- 5 fases para  evaluar el proceso
+					- Inicio
+					- diagnóstico
+					- Establecimiento
+					- Actuación
+					- Aprendizaje
+			- Evaluaciónbasada en CMM para la mejora del proceso interno (CBA IPI)
+				- Evaluar la madurez relativa de una organización de software
+			- SPICE (ISO/IEC 15504)
+				- Conjunto de requerimientos para la evaluación del proceso de software
+				- Es un estándar para evaluar de manera objetiva cualquier proceso de sw
+			- ISO9001:2000 para software
+				- Estándar genérico que se aplica a cualquier organización que desee  mejorar la calidad delos productos, sistemas o servicios que proporciona
+					- Aplicable a organizaciones de sw
+		- Modelos del proceso preescriptivo
+			- Modelo de cascada
+				- Modelo en V
+					- Proporciona una forma de visualizar el modo de aplicación de las acciones de verificación y validación al trabajo de ingeniería inicial
+				- La comunicación hasta el despliegue fluye en forma razonablemente lineal
+				- Adaptaciones o  mejoras bien definidas a un sistema ya existente
+				- Requerimientos bien definivos y estabilidad razonable
+				- También llamado ciclo de vida básico
+				- Paradigma mas antiguo de la ingeniería de software
+				- Problemas
+					- Es raro que los proyectos reales sigan el flujo secuencial propuesto por el modelo
+					- Es dificil para el cliente enunciar de forma explícita todos los requerimientos
+					- El cliente debe ser paciente ya que no se dispondrá de una versión final hasta que el proyecto esté muy avanzado
+			- Modelos de proceso incremental
+				- Modelos de proceso evolutivo
+					- Prototipos
+					  collapsed:: true
+						- El cliente define un conjunto de objetivos generales para el sw, pero no identifica los requerimientos detallados para las funciones y características.
+						- El desarrollador no está seguro de la eficiencia de un algoritmo
+						- Se utiliza como una técnica que puede ser utilizada en cualquiera de los modelos
+						- Representación de aquellos aspectos aspectos del sw que serán visibles para los usuarios finales
+						- Lo idea le es que sirva para identificar los requerimientos del software
+						  collapsed:: true
+							- Todos los participantes deben estar de acuerdo con esto
+						- Pueden utilizarse fragmentos de programas existentes o aplicar herramientas
+						- Brooks recomienda desechar el prototipo
+						- Problemas
+						  collapsed:: true
+							- Por el apuro de hacer que funcione, no se suele considerar la calidad general de software ni la facilidad de mantenimiento a largo plazo
+							- Es frecuente que llegue a compromisos respecto de la implementación a fin de hacer que el prototipo funcione rápido
+							  collapsed:: true
+								- Por ejemplo sistema operativo inapropiado, utilizar un lenguaje de programaición solo porque se cuenta con el, etc.
+					- Modelo espiral
+					  collapsed:: true
+						- Propuesto por Barry Bohem
+						- Naturaleza iterativa de hacer prototipos con los aspectos controlados y sistémicos del modelo de cascada
+						- Desarrollo rápido de versiones cada vez más completas
+						- Modelo del proceso impulsado por el riesgo
+						- Dos características distintivas
+						  collapsed:: true
+							- Enfoque cíclico para el crecimiento incremental del grado de definición de un sistema y su implementación
+							  collapsed:: true
+								- A lo largo de los ciclos (a medida que se avanza con el desarrollo), se aumenta la especificidad (el grado de detalle) con los que se define tanto el sistema en sí como su implementación (la forma en que se llevará a cabo)
+							- Puntos de referencia de anclaje puntual para asegurar el compromiso del participante con soluciones factibles y mutuamente satisfactorias
+							  collapsed:: true
+								- Se establecen puntos de control para verificar que todos estén de acuerdo con los resultados
+								- Combinación de productos del trabajo y condiciones que se encuentran a lo largo de la trayectoria de la espiral
+						- Divide cada iteración en una serie de actividades estructurales
+						- Puede aplicarse a lo largo de toda la vida del sw
+						- Enfoque realista para del desarrollo de sistemas y sw a gran escala
+						- Permite aplicar prototipos en cualquier etapa de la evolución del producto
+						- Demanda mucha experiencia en la evaluación de risgo y se basa en ella para llegar al éxito
+					- Son iterativos
+					- Dificultad en la planificación debido a la incertidumbre en el número de ciclos que se requieren para elaborar el producto
+					  collapsed:: true
+						- La mayoría de técnicas se basan en un planteamiento lineal de las actividades
+					- No establecen la velocidad máxima de la evolución. Si ocurren muy rápido se tiene tiempo ocioso, y si ocurre muy lento perjudica a la productividad
+				- Modelos Concurrentes
+					- También llamada ingeniería concurrente
+					- Puede presentar elementos iterativos y concurrentes de cualquiera de los modelos de proceso descritos
+					- Define una serie de eventos que desencadenan transiciones de un estado a otros para cada una de las actividades, acciones o tareas de la ingeniería de software
+						- Similar a una máquina de estados del proceso
+					- Aplicable a todos los tipos de desarrollo de software
+					- Proporciona un panorama apropiado delestado actual del proyecto
+					- En vez de definir secuencia de actividades, acciones y tareas, define una red del proceso
+				- Dar rápidamente cierta funcionalidad limitada a los usuarios y aumentarla en las entregas posteriores de software
+				- Combina elementos de los flujos de proceso lineal y paralelo
+					- Secuencias lineales de forma escalonada
+						- incrementos
+							- Primer incremento producto fundamental
+								- Plan para los  incrementos
+							- Cada incremento es un producto funcional
+							- Se planean para evitar riesgos técnicos
+		- Modelos de proceso especializado
+			- Desarrollo basado en componentes
+				- Los componentes son desarrollado por vendedores que los ofrecen como productos
+					- Interfaces bien definidas para zuna mejor integración
+				- Incorpora muchas características del modelo espiral
+				- Construye aplicaciones a partir de fragmentos de sw prefabricados
+				- Se comienza con la identificación de candidcatos de componentes
+				- Se reduce tanto el tiempo de desarrollo como el costo del proyecto
+				- Etapas
+					- Sub title
+					  collapsed:: true
+						- 1. Se investigan y evalúan  según el tipo de aplicación, productos disponibles basados en componentes
+					- Sub title
+					  collapsed:: true
+						- 2. Se consideran los aspectos de integración de los componentes
+					- Sub title
+					  collapsed:: true
+						- 3. Se diseña una arquitectura del sw que reciba a los componentes
+					- Sub title
+					  collapsed:: true
+						- 4. Se integran los componentes en la arquitectura
+					- Sub title
+					  collapsed:: true
+						- 5. Se efectúan pruebas exhaustivas para asegurar la funcionalidad
+			- Modelo de métodos formales
+				- Actividades que llevan a la especificación matemática formal del software de cómputo
+				- Especificar, desarrollar y verificar un sistema por medio del empleo de una notación matemática
+				- Varicación: ingeniería de software quirófano
+				- Las correcciones no se realizan a través de una revisión as hoc, sino con la aplicación de análisis matemático
+				- Software libre de defectos
+				- Pocos desarrolladores con la formación necesaria
+				- Comunicación complicada con clientes sin complejidad técnica
+				- Se utilizan en softwares donde la seguridad es clave
+					- Control electrónico de aeronaves
+					- equipos médicos
+			- Desarrollo orientado a aspectos
+				- Los requerimientos de aspecto definen aquellas preocupaciones globales que tenen algún efecto a través de la arquitectura del sw.
+				- El DSOA o POA es un paradigma de ingeniería de sw relativamente nuevo que proporciona un proceso y enfoque metodológico para definir, especificar, diseñar y construir aspectos
+				- Los aspectos comunes y sistémicos incluyen interfaces de usuario, trabajo en colaboración, distribución, persistencia, administración de la memoria, procesamiento de las transacciones, seguridad, integridad, etc.
+				- Se podría decir también que un aspecto es una funcionalidad transversal. Afecta a múltiples módulos pero no encaja bien en la estructura tradicional de clases o funciones.
+				- Los aspectos son "mecanismos más allá de subrutinas y herencia para localizar la expresión de una preocupación global"
+					- Aparece en muchos lugares del códgo
+						- La idea es que lo definís en un solo lugar como aspecto y luego lo inyectas donde lo necesites usar
+				- Es probable que un proceso así adopte características tanto de los modelos de proceso evlutivo como concurrente
+		- Proceso Unificado
+			- Impulsado por el caso de uso, centrado en la arquitectura, iterativo e incremental
+			- Mismos autores (Rumbaugh, Booch y Jacobson) que UML. Lo utilizan como su lenguaje estándar
+			- Fases
+				- Fase de concepción
+					- Comunicación con el cliente
+					- Requerimientos fundamentales
+						- Casos de uso
+					- características y funciones de clases principales
+					- Plan para el proyecto
+						- Programa de actividades
+					- Riesgos principales
+					- Candidatos a subsistemas principales
+				- Fase de elaboración
+					- Se mejoran y amplían los CU
+					- Aumenta la representación de la arquitectura
+						- 5 puntos de vista del software
+							- Modelos de CUs
+							- De requerimientos
+							- de diseño
+							- De implementación
+							- de despliegue
+				- Fase de construcción
+					- Se desarrollan los componentes que harán que los CUs sean operativos
+					- Se completan modelos de requerimientos y diseño
+					- Se implementan en código todas las características y funciones para el incremento
+						- Pruebas unitarias
+						- Actividades de integración
+						- Actividades de aceptación
+				- Fase de transición
+					- Se da a los usuarios el sw para las pruebas beta
+					- Se reportan defectos y cambiso necesarios
+					- Se genera información de apoyo necesaria
+				- Fase de producción
+					- Se vigila el uso del software
+					- Se brinda apoyo para el ambiente de operación
+					- Se reportan defectos y solicitudes de cambio
+			- Las fases se realizan por cada incremento que se realiza a lo largo del proceso
+		- Modelos del proceso personal y del equipo
+			- Proceso personal del software (PPS)
+				- Pone el énfasis en la medicion personal tanto del producto del trabajo que se genera como de su calidad
+				- El trabajador
+					- Valora su propio trabajo
+					- Planifica el proyecto
+					- Controla la calidad de todos los productos que se desarrollen
+				- 5 actividades estructurales
+					- Planeación
+					- Diseño de alto nive
+					- Revisión del diseño de alto nivel
+					- Desarrollo
+					- Post mórtem
+				- Sub title
+			- Proceso del equipo de software (PES)
+				- El objetivo es contruir un equipo "autodirigido"
+					- De 3 a 20 ingenieros
+					- Planeen y den seguimiento a su trabajo
+					- Establezcan metas y sean dueños de sus procesos y planes
+				- Utiliza una variedad de scripts formatos y estándares
+			- Sub title
+	- Tecnología del proceso
+	- Producto y proceso
+- Compromiso con la calidad
+- ## Práctica de la ingeniería de software
+- Sub title
+	- 1. Entender el problema (Comunicación y análisis)
+- Sub title
+	- 2. Planear la solución (modelado y diseño del software)
+- Sub title
+	- 3. Ejecutar el plan (generación del código)
+- Sub title
+	- 4. Examinar la exactitud del resultado (probar y asegurar la calidad)
+- Principios generales
+	- La razón de que exista todo
+	- MSE (Mantentlo sencillo, estúpido...)
+	- Mantener la visión
+	- Otros consumiran lo que usted produce
+	- Ábrace al futuro
+	- Piense!
+- ## Administración del proyecto de software
+- Actividad sombrilla de la ingeniería de sw
+- Personas (personal)
+	- People-CMM
+		- Modelo de madurez de capacidades del personal
+	- Participantes
+		- Gerentes
+		- Profesionales
+		- Clientes
+		- Usuariso
+		- Se debe maximizar las capacidades de cada uno
+	- Líderes de equipo
+		- Modelo MOI de liderazgo
+			- MOtivación
+			- Organización
+			- Innovación
+			- Lo propone Weinberg
+	- Equipo de software
+		- 4 paradigmas según Constantine
+			- Paradigma cerrado
+				- Jerarquía de autoridad tradicional
+			- Paradigma aleatorio
+				- Estructura mas felxible
+				- Depende de la iniciativa individual de los miembros del equipo
+				- Innovación y avance
+			- Paradigma abierto
+				- INtermedio entre los dos anteriores
+			- Paradigma síncrono
+				- Divide el problema en problemas mas pequeños y los miembros trabajan en cada uno de ellos con poca comunicación entre ellos
+		- Se puede llegar a excluir a un miembro del equipo que perjudique a la productividad
+- Producto
+	- Objetivos
+	- Ámbitos
+		- Contexto
+		- Objetivos de la información
+		- Función y desempeño
+	- Se recomienda cierta división del problema para tener una decomposición en la solución (software)
+		- Luego se puede seguir con una descomposición mas específica e inclusive de varios niveles a medida que se avanza con el proceso
+- Proceso
+	- Marco conceptual para establecer un plan para el desarrollo de sw
+	- Se debe decidir qué proceso es el mas adecuado
+- Proyecto
+	- Se debe comprender qué puede salir mal, de modo que los problemas puedan evitarse
+	- Principio W5HH
+		- Son una serie de preguntas que conducen a una definición de las características clave del proyecto y al plan de proyecto resultante
+	- Debe organizarse en forma que permita triunfar al equipo de software
+	- Planificación
+		- Plan de calidad
+		- Plan de validación
+		- Plan de manejo de configuración
+		- Plan de mantenimiento
+		- Plan de desarrollo de perosnsl
+		- Secciones de los planes
+			- Introducción
+			- Organización del proyecto
+			- Analisis de riesgos
+				- Riesgos del proyecto
+				- Riesgos del producto
+				- Riesgos del negocio
+				- catastróficos
+				- Serios
+				- Tolerables
+				- Insignificantes
+			- Requerimientos de recursos de sw y hw
+			- División de trabajo
+			- Calendario de trabajo
+			- Mecanismos de monitoreo y reporte

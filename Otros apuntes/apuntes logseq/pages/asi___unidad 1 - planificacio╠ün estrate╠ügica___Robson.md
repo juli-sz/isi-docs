@@ -1,0 +1,33 @@
+# Capitulo 7
+	- ## Tipos de inversiones
+		- ### Inversiones de valor operacional
+			- Mejora en la productividad
+			- Proyectos de inversiones en el proceso de transacción
+			- Corto plazo
+			- Justificaciones financieras tradicionales
+		- ### Inversiones de valor estratégico
+			- Intenta aumentar el potencial para generar ingresos
+			- largo plazo
+			- Muy dificil de cuantificar
+		-
+		- ### Inversiones de umbral
+			- Son las que debe hacer una empresa para operar en la industria
+			- Es obligatoria
+		- ### Inversiones de infraestructura
+			- No suelen generar beneficios directos
+			- Contribuyen con muchos otros generadores de valor
+			- Mediano plazo
+		- ![image.png](../assets/image_1751240834863_0.png)
+	- ## Valor de información
+		- ### Dominio empresarial
+			- ### Rendimiento de la inversión
+			- ### Adecuación estratégica
+			- ### Ventaja competitiva
+			- ### Apoyo de informacion para el *management*
+			- ### Reacción competitiva
+			- ### Arquitectura estratégica de los SI
+		- ### Dominio tecnológico
+			- ### Arquitecrtura estratégica de los SI
+			- ### Incertidumbre de decisión
+			- ### Incertidumbre técnica
+			- ### Riesgo de infraestructura

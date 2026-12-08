@@ -1,0 +1,15 @@
+# Desarrollos/temas importantes
+	- Error en los sitemas de control
+	- ## Respuestas del sistema
+		- ### Transitoria
+		- ### Estable
+	- ## Sistemas con entradas múltiples
+	- ## Estabilidad en los Sistemas de Control
+	- ## Controladores
+		- ### On/off
+		- ### Proporcionales
+		- ### Integrales
+		- ### Proporcionales-integrales (PI)
+		- ### Proporcionales-derivartivos (PD)
+		- ### Proporcionales-integrales-derivativos (PID)
+		-

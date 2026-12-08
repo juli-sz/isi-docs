@@ -1,0 +1,3 @@
+- entocnes estoy escribiensdo la intro
+- UNa historia de usuario es un elemento para capturar las necesidades del clietne
+-
