@@ -11,6 +11,7 @@ Apuntes de la carrera de **Ingeniería en Sistemas de Información** (UTN Facult
 ## Materias
 
 - [[ASI/index|Administración de Sistemas de Información (ASI)]]
+- [[TPLA/index|Tecnologías para la Automatización (TPLA)]]
 
 ## Sobre este sitio
 
