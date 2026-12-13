@@ -12,6 +12,7 @@ Apuntes de la carrera de **Ingeniería en Sistemas de Información** (UTN Facult
 
 - [[ASI/index|Administración de Sistemas de Información (ASI)]]
 - [[TPLA/index|Tecnologías para la Automatización (TPLA)]]
+- [[PYE/index|Probabilidad y Estadística (PYE)]]
 
 ## Sobre este sitio
 
