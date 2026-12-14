@@ -47,12 +47,12 @@ flowchart LR
 
 | Dónde | Qué es |
 | :--- | :--- |
-| `CampusPYE-2025/` | Material del **campus 2025**: [[Guia TP ISI 2025.pdf\|Guía de TP ISI 2025]] (la más actualizada), [[programa alumnos.pdf\|programa 2025]] (unidades, evaluaciones, cronograma y bibliografía), [[TPI2025.pdf\|TPI 2025]] (trabajo integrador guiado, Excel o R), [[Tablas estadisticas.pdf\|tablas estadísticas]] (normal, t, χ²), [[Tablas-Unidad 7 y 8.pdf\|cuadro de estimación]] y los **apuntes `Unidad N.pdf`** (Unidad 5 y 6, 8 y 10 son de Garber). Hay copias de la guía, las tablas y el programa también en la raíz de `Fuentes/`. |
+| `CampusPYE-2025/` | Material del **campus 2025**: [[CampusPYE-2025/Guia TP ISI 2025.pdf\|Guía de TP ISI 2025]] (la más actualizada), [[CampusPYE-2025/programa alumnos.pdf\|programa 2025]] (unidades, evaluaciones, cronograma y bibliografía), [[TPI2025.pdf\|TPI 2025]] (trabajo integrador guiado, Excel o R), [[CampusPYE-2025/Tablas estadisticas.pdf\|tablas estadísticas]] (normal, t, χ²), [[Tablas-Unidad 7 y 8.pdf\|cuadro de estimación]] y los **apuntes `Unidad N.pdf`** (Unidad 5 y 6, 8 y 10 son de Garber). Hay copias de la guía, las tablas y el programa también en la raíz de `Fuentes/`. |
 | `U1 … U10 *.pdf` | **Teoría actual** de la cátedra, una por unidad (la 5 y la 6 vienen juntas). Es la **fuente principal** de estos apuntes. |
 | `Otros años/` | Material de años anteriores: **apunte de cátedra 2020**, **Guía de TP 2020** (TP1 a TP10 con las tablas de la normal, t de Student y chi cuadrado), **resoluciones de los TP** (`TP1-…docx` a `TP10-…docx`), planillas de fórmulas y un cuadro resumen de estimación. |
 | `modelos/` | **Modelos de examen** (parciales 2020 y 2021, teóricos y prácticos, con revisión del intento), pregunteros, hojas de fórmulas, planillas resueltas y fotos de exámenes. |
 | `Para resolver ejercicios.docx` | Guía **paso a paso** para resolver cada tipo de TP. |
-| `Modelofinal-cATEDRA.docx` | **Modelo de examen final** de la cátedra. |
+| `Modelofinal-Catedra.docx` | **Modelo de examen final** de la cátedra. |
 
 > [!warning] ⚠️ El material tiene dos épocas
 > El **apunte 2020** (Garber / Castro) y la **teoría actual** (Dra. Cáceres, problemas ambientados en una curtiembre) siguen la misma materia pero con distinto orden y notación. Estos apuntes siguen la **teoría actual** (U1 a U10); el apunte 2020 y las guías de TP se usaron para completar ejercicios y contrastar. Donde se contradicen, se marca con ⚠️.

@@ -28,10 +28,10 @@ aliases: [Bibliografía de PYE, Fuentes PYE]
 
 | Material | Qué contiene | Uso |
 | :--- | :--- | :--- |
-| [[Guia TP ISI 2025.pdf\|Guía de TP ISI 2025]] | **Guía vigente**: TP1 a TP9 más problemas integradores, con casos de una curtiembre (Prof. Cáceres y Prof. García) | Resuelta en [[GuiaTP2025/index\|GuiaTP2025]] · [[Guías de ejercicios PYE]] |
-| [[programa alumnos.pdf\|Programa 2025]] | Unidades, carga horaria, sistema de evaluación, cronograma y bibliografía oficial | [[Ruta de estudio PYE]] |
+| [[CampusPYE-2025/Guia TP ISI 2025.pdf\|Guía de TP ISI 2025]] | **Guía vigente**: TP1 a TP9 más problemas integradores, con casos de una curtiembre (Prof. Cáceres y Prof. García) | Resuelta en [[GuiaTP2025/index\|GuiaTP2025]] · [[Guías de ejercicios PYE]] |
+| [[CampusPYE-2025/programa alumnos.pdf\|Programa 2025]] | Unidades, carga horaria, sistema de evaluación, cronograma y bibliografía oficial | [[Ruta de estudio PYE]] |
 | [[TPI2025.pdf\|TPI 2025]] | Trabajo integrador guiado (central de datos de una curtiembre; Excel o R) | [[Guías de ejercicios PYE]] |
-| [[Tablas estadisticas.pdf\|Tablas estadísticas]] | Tabla Nº 1 (normal, áreas de 0 a z), Nº 2 (t de Student), Nº 3 (χ²) | [[Formulario PYE]] |
+| [[CampusPYE-2025/Tablas estadisticas.pdf\|Tablas estadísticas]] | Tabla Nº 1 (normal, áreas de 0 a z), Nº 2 (t de Student), Nº 3 (χ²) | [[Formulario PYE]] |
 | [[Tablas-Unidad 7 y 8.pdf\|Cuadro de estimación]] | Esquema de estimación puntual y por intervalos | [[Unidad 8 - Estimación de parámetros/index\|Unidad 8]] |
 | `Unidad 1.pdf` … `Unidad 10 Garber.pdf` | Apuntes del campus por unidad (las de las unidades 5 y 6, 8 y 10 son del Ing. Mario J. Garber; las demás, presentaciones de la Dra. Cáceres) | Contraste y resolución de la guía |
 
@@ -46,7 +46,7 @@ aliases: [Bibliografía de PYE, Fuentes PYE]
 | [[GUIA TP P&E 2020.pdf\|Guía de TP 2020]] | Enunciados de **TP1 a TP10** y tablas Nº 1 (normal), Nº 2 (t de Student) y Nº 3 (chi cuadrado) | Ejercicios y tablas → [[Guías de ejercicios PYE]] |
 | `TP1-…docx` a `TP10-…docx` (en `Otros años/`) | Resoluciones de los trabajos prácticos | Ejercicios modelo |
 | [[Para resolver ejercicios.docx\|Para resolver ejercicios]] | Guía paso a paso por tipo de TP | Método de resolución |
-| [[Modelofinal-cATEDRA.docx\|Modelo de examen final]] | Modelo de final de la cátedra | [[Modelos de examen PYE]] |
+| [[Modelofinal-Catedra.docx\|Modelo de examen final]] | Modelo de final de la cátedra | [[Modelos de examen PYE]] |
 | `modelos/` | Parciales 2012, 2020 y 2021, pregunteros y hojas de fórmulas | [[Modelos de examen PYE]] |
 
 ## Bibliografía que cita la cátedra
@@ -73,7 +73,7 @@ Aparece al final de cada presentación. Es la **misma** de la materia, repartida
 
 ## Bibliografía oficial del programa 2025
 
-Según el [[programa alumnos.pdf|programa 2025]]:
+Según el [[CampusPYE-2025/programa alumnos.pdf|programa 2025]]:
 
 - **En biblioteca:** Lipschutz (1971) *Probabilidad*, McGraw-Hill · Meyer, Campos y Cuéllar (1973) *Probabilidad y aplicaciones estadísticas* · Montgomery y Runger (2016) *Probabilidad y estadística aplicadas a la ingeniería*, Limusa · Spiegel (2001) *Probabilidad y estadística: teoría y problemas*, Schaum · Walpole, Myers, Myers y Cruz (1992) *Probabilidad y estadística*, McGraw-Hill · Walpole, Myers, Myers y Ye (2012) *Probabilidad y estadística para ingeniería y ciencias*, 8ª ed., Pearson.
 - **Biblioteca electrónica:** Delgado de la Torre (2007) *Probabilidad y estadísticas para ciencias e ingenierías* · Diz Cruz (2016) *Estadística básica, introducción a la estadística con R* · Johnson (2012) *Probabilidad y estadística para ingenieros*, 8ª ed., Pearson · Quevedo Urías y Pérez Salvador (2015) *Estadística para ingeniería y ciencias*, Patria · Romero Villafranca y Zúnica Ramajo (2020) *Métodos estadísticos para ingenieros*, UPV · Trejos Buriticá (2019) *Probabilidad y estadística para ingenieros*, Eco Ediciones.

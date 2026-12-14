@@ -406,7 +406,7 @@ $$70{,}58\pm1{,}96\cdot\frac{1{,}7433}{\sqrt{58}}=70{,}58\pm0{,}45\ \Rightarrow\
 
 ### Anexo — ítems del Modelo de examen final de la cátedra que **no** están en la Guía
 
-> [!note] ⚠️ La Guía (p.53) solo trae los ítems a) a e). El **Modelo de examen final** de la cátedra (`Modelofinal-cATEDRA.docx`) agrega los siguientes con los mismos datos de la ojiva; se resuelven como práctica, sin respuesta oficial en el material.
+> [!note] ⚠️ La Guía (p.53) solo trae los ítems a) a e). El **Modelo de examen final** de la cátedra (`Modelofinal-Catedra.docx`) agrega los siguientes con los mismos datos de la ojiva; se resuelven como práctica, sin respuesta oficial en el material.
 
 - **Q2 menor que 70,5:** $n/2=29$ → clase $[69;70{,}5)$ ($F_i=29\ge29$). $Me=69+1{,}5\cdot\dfrac{29-10}{19}=\mathbf{70{,}5}$. Como la especificación pide $Q_2<70{,}5$ y $Q_2=70{,}5$ (no es menor): **NO cumple** (queda exactamente en el límite). ⚠️ Es un caso de borde: conviene dejar planteada la consulta.
 - **Tiempo de producción** ($N(\mu=9;\ \sigma=1{,}2)$ h; tiempo normal $\le8$ h): $z=\dfrac{8-9}{1{,}2}=-0{,}83$ ; $A(0{,}83)=0{,}2967$ (tabla Nº 1) ⟹ $P(X\le8)=0{,}5-0{,}2967=\mathbf{0{,}2033}$ → **≈ 20,3 %** de los lotes en tiempo normal.

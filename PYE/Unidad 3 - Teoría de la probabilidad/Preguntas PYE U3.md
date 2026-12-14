@@ -4,7 +4,7 @@ aliases: [Checklist U3 PYE]
 ---
 # ✅ Checklist U3 — Teoría de la probabilidad
 
-*Las preguntas siguen las «preguntas para razonar» de [[U3 Probabilidades.pdf|U3]], el [[TP5-Teoria de la Probabilidad.docx|TP5]] y los parciales de años anteriores ([[2do Examen parcial teórico 2021_ Revisión del intento.pdf|2do teórico 2021]], [[Modelofinal-cATEDRA.docx|modelo de final]]). Mapa completo de exámenes: [[Modelos de examen PYE]]; de TP: [[Guías de ejercicios PYE]].*
+*Las preguntas siguen las «preguntas para razonar» de [[U3 Probabilidades.pdf|U3]], el [[TP5-Teoria de la Probabilidad.docx|TP5]] y los parciales de años anteriores ([[2do Examen parcial teórico 2021_ Revisión del intento.pdf|2do teórico 2021]], [[Modelofinal-Catedra.docx|modelo de final]]). Mapa completo de exámenes: [[Modelos de examen PYE]]; de TP: [[Guías de ejercicios PYE]].*
 
 ## Base: experimento, espacio muestral y eventos
 
