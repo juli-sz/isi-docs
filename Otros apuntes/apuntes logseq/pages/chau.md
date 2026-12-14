@@ -1,2 +1,0 @@
-- [[apuntes logseq/apuntes logseq/pages/asi]]
-	- hdfthtf

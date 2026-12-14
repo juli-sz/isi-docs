@@ -1,6 +1,0 @@
-- El RDP está desactivado
-- Tengo que fijarme qué puertos se están escuchando y ver que solo estén los de tango
-- Otra forma de que entren es que lo hagan por la cuenta de telecom (proveedor)
-- La forma en que se comparte la pantalla de la vps está una capa por encima del sistema operativo por lo que no sería una vulnerabilidad
-- PUeden entrar por el sitio del proveedor
-- zerotier es para armar una lan virtual y que sea mas seguro

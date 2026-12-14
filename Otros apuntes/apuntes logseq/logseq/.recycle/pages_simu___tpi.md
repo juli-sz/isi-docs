@@ -1,4 +1,0 @@
-- parte-1
-	- ==Idea==: tomar el tiempo promedio de abandono cuando llaman a la sucursal. Y contar cuantas llamadas superaron dicho tiempo de espera en un periodo. Para luego cambiar algo en la simulación y esperar que la cantidad de llamadas que supere el tiempo de abandono no supere un máximo
-		-
-		-
