@@ -26,23 +26,23 @@ $$IC:\ \bar x\pm t_1\frac{S_x}{\sqrt{n-1}}\qquad P\!\left(\bar x-t_1\frac{S_x}{\
 
 ## Valores de la tabla citados
 
-| $\nu$ | NC 90 % | NC 95 % | NC 99 % | Fuente |
-|:--:|:--:|:--:|:--:|---|
-| 29 | **1,699** | **2,045** | **2,756** | U8 p.11-12 |
-| 24 | 1,71 | — | — | parcial 2020, preg. 7 |
-| 22 | — | — | 2,82 | TP9 ej. 7 |
-| 16 | — | — | 2,92 | TP9 ej. 5 |
-| 17 | — | **2,110** (95 %) | — | integrador U8 p.25: $t(\nu=17)$ |
+| $\nu$ |  NC 90 %  |     NC 95 %      |  NC 99 %  | Fuente                          |
+| :---: | :-------: | :--------------: | :-------: | ------------------------------- |
+|  29   | **1,699** |    **2,045**     | **2,756** | U8 p.11-12                      |
+|  24   |   1,71    |        —         |     —     | parcial 2020, preg. 7           |
+|  22   |     —     |        —         |   2,82    | TP9 ej. 7                       |
+|  16   |     —     |        —         |   2,92    | TP9 ej. 5                       |
+|  17   |     —     | **2,110** (95 %) |     —     | integrador U8 p.25: $t(\nu=17)$ |
 
 ## Ejemplo: fallas por cuero (Caso A, p.11-12)
 
 $\bar x=3{,}70,\ S_x=1{,}8285,\ n=30\ (\nu=29)$ ⟹ $\dfrac{S_x}{\sqrt{n-1}}=\dfrac{1{,}8285}{\sqrt{29}}=\dfrac{1{,}8285}{5{,}385}=0{,}3395$.
 
-| NC | $t_1$ | Error $t_1\cdot0{,}3395$ | IC (fallas/cuero) |
-|:--:|:--:|:--:|:--:|
-| 90 % | 1,699 | 0,5769 | $[3{,}1231;\ 4{,}2769]$ |
-| 95 % | 2,045 | 0,6942 | $[3{,}0058;\ 4{,}3942]$ |
-| 99 % | 2,756 | 0,9357 | $[2{,}7643;\ 4{,}6357]$ |
+|  NC  | $t_1$ | Error $t_1\cdot0{,}3395$ |    IC (fallas/cuero)    |
+| :--: | :---: | :----------------------: | :---------------------: |
+| 90 % | 1,699 |          0,5769          | $[3{,}1231;\ 4{,}2769]$ |
+| 95 % | 2,045 |          0,6942          | $[3{,}0058;\ 4{,}3942]$ |
+| 99 % | 2,756 |          0,9357          | $[2{,}7643;\ 4{,}6357]$ |
 
 **Interpretación (95 %):** si la especificación exige $\mu\le3$ fallas, el $LI=3{,}01>3{,}00$ ⟹ el proceso **NO cumple**, con 95 % de confianza ⟹ criterio del jefe de calidad ("si el LI supera 3, se detiene el proceso") ⟹ **detener y ajustar**. Con $\bar x=2{,}5$ y el mismo $S_x$: $IC_{95\%}=[1{,}80;\ 3{,}19]$, $LI<3$ ⟹ cumpliría.
 En la comparación con la Normal: $t_1=2{,}045$ vs $z=1{,}96$ ⟹ el IC con $t$ es $\dfrac{2{,}045}{1{,}96}-1\approx4{,}3\ \%$ **más ancho**.

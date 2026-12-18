@@ -10,8 +10,9 @@ aliases: [Probabilidades con la media muestral, Estandarización de la media mue
 
 1. **Identificar** $\mu,\ \sigma$ (de la población) y $n$ (y $N$ si es sin reposición).
 2. **Decidir la fórmula del error estándar**:
-   - con reposición / población infinita / $n/N<0{,}05$: $\sigma_{\bar x}=\sigma/\sqrt n$;
-   - sin reposición con $n/N\ge0{,}05$: $\sigma_{\bar x}=\dfrac{\sigma}{\sqrt n}\sqrt{\dfrac{N-n}{N-1}}$.
+   - **con reposición**, **o** población infinita, **o** sin reposición pero con $n/N<0{,}05$ (basta que se cumpla **una**): $\sigma_{\bar x}=\sigma/\sqrt n$;
+   - **sin reposición Y** $n/N\ge0{,}05$ (las dos a la vez): $\sigma_{\bar x}=\dfrac{\sigma}{\sqrt n}\sqrt{\dfrac{N-n}{N-1}}$.
+   - Es decir: con reposición nunca se corrige; sin reposición se calcula $n/N$ y se corrige solo si da $\ge0{,}05$ ([[Muestreo sin reposición y factor de corrección]]).
 3. **Justificar la Normal** (TCL): variable original normal, o $n\ge30$ → $\bar x\sim N(\mu;\sigma^2_{\bar x})$.
 4. **Estandarizar**: $z=\dfrac{\bar x-\mu}{\sigma_{\bar x}}$.
 5. **Buscar** en la tabla normal ([[PYE/Fuentes/Tablas estadisticas.pdf|Tabla N° 1]]) $P(0\le Z\le z)$ (tabla de áreas desde 0) y combinar con la simetría ($0{,}50$ a cada lado de la media).

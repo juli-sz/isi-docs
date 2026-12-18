@@ -6,6 +6,9 @@ aliases: [Factor de corrección para poblaciones finitas, FCF, Muestreo sin repo
 
 *(U7 p.5-6 y p.11; Apunte 2020 cap. 6.1 y ap. B.)* Caso **sin reposición** (población **finita**, p. ej. control de recepción de un lote): el universo se reduce con cada extracción.
 
+> [!note] ¿Qué significa "población infinita"?
+> En la práctica toda población es finita. "Infinita" es un **modelo**: extraer un elemento **no cambia** la probabilidad del siguiente. La cátedra lo usa para (1) el muestreo **con reposición** (devolvés el elemento, la población nunca se agota: "equivalente a una población de tamaño infinito", U7 p.4) y (2) un **lote muy grande** frente a la muestra ($n/N<0{,}05$). En ambos casos vale $\sigma/\sqrt n$ sin corregir.
+
 ## Qué cambia respecto del caso con reposición
 
 | Concepto | Con reposición | Sin reposición |

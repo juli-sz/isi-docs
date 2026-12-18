@@ -78,6 +78,7 @@ Detalle: [[Distribución muestral de la varianza y del desvío]].
 $$E(S_x)=\sigma\qquad V(S_x)=\frac{\sigma^2}{2n}\qquad DS(S_x)=\frac{\sigma}{\sqrt{2n}}\qquad S_x\sim N\ (n\to\infty)$$
 
 - Ejemplo (p.7): $\sigma=3{,}2$, $n=16$ ⟹ $DS(S_x)=0{,}565$ s; $\sigma=0{,}30$, $n=25$ ⟹ $0{,}0424$ s.
+- 🧠 **Idea:** cada muestra da un $S_x$ distinto; $DS(S_x)$ mide cuánto se equivoca por azar una muestra típica (no es un cambio del proceso). Explicación paso a paso con ejemplo: [[Distribución muestral de la varianza y del desvío]].
 - ⚠️ "$S_x$ insesgado" es una **aproximación para $n$ grande** ($S_x^2$ **sí es sesgado**, U8).
 
 # 5. Teorema central del límite
